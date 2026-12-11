@@ -113,7 +113,7 @@ function anotarClientesCitados(proposicoes) {
 }
 
 function mlEscapeHtmlClienteDestaque(valor) {
-  return String(valor ?? '')
+  return require('./email_text_js').decodeHtmlText(String(valor ?? ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -412,7 +412,7 @@ function radar03SemNovidadeUrl() {
 }
 
 function radar03Escape(valor) {
-  return String(valor ?? '')
+  return require('./email_text_js').decodeHtmlText(String(valor ?? ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
